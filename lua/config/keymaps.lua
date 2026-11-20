@@ -33,6 +33,7 @@ map("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostic [Q]ui
 -- File editing
 map("n", "<leader>s", "<cmd>w<CR>", { desc = "[S]ave file in buffer" })
 map("n", "<leader>a", "<cmd>wa<CR>", { desc = "[S]ave [A]ll files in buffers" })
+-- map("n", "<C-i>\"", "<cmd>ciw\"Ctrl-r")
 
 -- Move lines
 map("n", "<A-j>", ":m .+1<cr>==")
@@ -117,4 +118,7 @@ map("n", "<S-j>", "<cmd>cnext<CR>", { desc = "Quickfix: next" })
 map("n", "<S-k>", "<cmd>cprev<CR>", { desc = "Quickfix: previous" })
 
 -- Oil.nvim
-map("n", "<leader>e", "<cmd>Oil --float<CR>", { desc = "Oil: Op[e]n parent directory" })
+map("n", "<leader>e", "<cmd>Oil<CR>", { desc = "Oil: Op[e]n parent directory" })
+map("n", "<leader>pl", "<cmd>PlantumlLaunchBrowser<CR>", { desc = "PlantUML: [L]aunch Browser" })
+map("n", "<leader>pt", "<cmd>PlantumlServerStart<CR>", { desc = "PlantUML: Server S[t]art" })
+map("n", "<leader>ps", "<cmd>PlantumlServerStop<CR>", { desc = "PlantUML: [S]erver Stop" })

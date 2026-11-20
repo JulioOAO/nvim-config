@@ -34,7 +34,19 @@ return {
 				},
 			},
 		}
+		vim.lsp.config("plantuml_lsp", {
+			cmd = {
+				"C:/Users/julio/go/bin/plantuml-lsp.exe",
+				-- "--stdlib-path=/path/to/plantuml-stdlib",
 
+				-- Elije opcionalmente una de estas dos opciones para diagnósticos:
+				-- "--jar-path=/path/to/plantuml.jar",
+				-- "--exec-path=plantuml",
+			},
+			filetypes = { "plantuml" },
+			root_markers = { ".git" }, -- Equivalente moderno para la detección de la raíz del proyecto
+			settings = {},
+		})
 		vim.lsp.enable({ "luals", "ty", "ruff", "postgres_lsp", "plantuml_lsp" })
 	end,
 }
