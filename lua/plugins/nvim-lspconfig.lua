@@ -47,6 +47,6 @@ return {
 			root_markers = { ".git" }, -- Equivalente moderno para la detección de la raíz del proyecto
 			settings = {},
 		})
-		vim.lsp.enable({ "luals", "ty", "ruff", "postgres_lsp", "plantuml_lsp" })
+		vim.lsp.enable({ "luals", "ty", "ruff", "postgres_lsp", "plantuml_lsp", "tsc" })
 	end,
 }
