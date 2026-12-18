@@ -119,6 +119,9 @@ map("n", "<S-k>", "<cmd>cprev<CR>", { desc = "Quickfix: previous" })
 
 -- Oil.nvim
 map("n", "<leader>e", "<cmd>Oil<CR>", { desc = "Oil: Op[e]n parent directory" })
+
+-- Plantuml
+map("n", "<leader>pu", "<cmd>PlantumlUpdate<CR>", { desc = "PlantUML: [U]pdate" })
 map("n", "<leader>pl", "<cmd>PlantumlLaunchBrowser<CR>", { desc = "PlantUML: [L]aunch Browser" })
 map("n", "<leader>pt", "<cmd>PlantumlServerStart<CR>", { desc = "PlantUML: Server S[t]art" })
 map("n", "<leader>ps", "<cmd>PlantumlServerStop<CR>", { desc = "PlantUML: [S]erver Stop" })
